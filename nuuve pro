@@ -1,0 +1,120 @@
+Build a full-stack AI-powered EdTech web app called "Nuuve" with the following complete specification:
+
+═══════════════════════════════════════
+BRAND & DESIGN SYSTEM
+═══════════════════════════════════════
+Name: Nuuve
+Tagline: "Learn Your Way"
+Font: Sora (headings, bold 700/800) + DM Sans (body)
+Colors:
+  --blue:   #3B5BFF
+  --purple: #7C4DFF
+  --cyan:   #2DE2E6
+  --bg:     #080D1A
+  --card:   #0F1929
+  --white:  #FFFFFF
+  --gray:   #A0AEC0
+  --red:    #FF4D6D
+
+Logo: Stylized "N" icon with flowing diagonal stroke + cyan spark dot at top-right, inside a subtle circle border. Blue→Purple→Cyan gradient. Paired with lowercase "nuuve" wordmark in Sora 800.
+
+Design style: Dark futuristic, glassmorphism cards, blue/purple gradient accents, glowing shadows, minimal Apple-style spacing. Every card has a 3px blue→purple→cyan gradient top bar. Bottom of every page has the same gradient bar.
+
+═══════════════════════════════════════
+CORE FEATURE — LEARNING TRANSFORMATION
+═══════════════════════════════════════
+The main product: user pastes or uploads any academic content (notes, textbook excerpt, concept). Nuuve AI transforms it into 4 personalized learning formats:
+
+1. MUSIC MODE 🎵
+   - Turns content into a rhythmic, memorable song or jingle
+   - Structured: verse → chorus → verse
+   - Uses the core facts as lyrics
+
+2. ACRONYM MODE 🧩
+   - Extracts key points and builds a memorable acronym
+   - Shows the full breakdown: each letter = one concept
+   - Example: VIR = Very Important Rule (V=Voltage, I=Current, R=Resistance)
+
+3. EXAM MODE ❓
+   - Generates 5 likely exam questions from the content
+   - Includes model answers
+   - Mix of MCQ, short answer, and application questions
+
+4. VISUAL MODE 👁️
+   - Generates a structured visual summary
+   - Includes: main concept, key sub-points, relationships, a simple diagram description
+   - Formatted as a clean mind-map style breakdown
+
+═══════════════════════════════════════
+PAGES & SCREENS
+═══════════════════════════════════════
+
+1. LANDING PAGE
+   - Hero: Large "nuuve" logo + tagline "Learn Your Way"
+   - Subheading: "A personalized learning transformation system"
+   - CTA button: "Start Learning Free" → goes to dashboard
+   - Feature highlights: 4 mode cards (Music, Acronym, Exam, Visual)
+   - How it works: 3 steps (Input → Process → Output)
+   - Testimonials section (placeholder)
+   - Footer with logo + tagline
+
+2. AUTH PAGES
+   - Sign Up page (name, email, password)
+   - Log In page
+   - Simple, centered card on dark background with logo at top
+
+3. DASHBOARD (main app screen)
+   Layout: Sidebar + main content area
+   
+   Sidebar:
+   - Nuuve logo at top
+   - Nav links: Dashboard, New Session, History, Settings
+   - User avatar + name at bottom
+   
+   Dashboard home:
+   - Welcome message: "Good morning, [name]"
+   - Quick stats: Sessions this week, Modes used, Streak
+   - Recent sessions list (topic, date, modes used)
+   - "Start New Session" big CTA button
+
+4. NEW SESSION PAGE (core feature)
+   Step 1 — Input:
+   - Large textarea: "Paste your notes or concept here..."
+   - OR: Upload file button (.txt, .pdf)
+   - Topic name input field
+   - "Transform →" button (gradient, glowing)
+   
+   Step 2 — Mode Selection:
+   - 4 mode cards shown in 2x2 grid
+   - Each card: icon + name + short description
+   - User can select one or multiple modes
+   - "Generate" button
+   
+   Step 3 — Results:
+   - Tab switcher for each selected mode
+   - Each tab shows the AI-generated output in a styled card
+   - Music Mode: lyrics with musical note styling
+   - Acronym Mode: large letters with breakdown
+   - Exam Mode: numbered questions with collapsible answers
+   - Visual Mode: structured outline with hierarchy
+   - "Save Session" button + "Share" button + "Regenerate" button
+
+5. HISTORY PAGE
+   - List of all past sessions
+   - Each row: topic name, date, modes used (pill badges), "View" button
+   - Search bar at top
+   - Filter by mode type
+
+6. SETTINGS PAGE
+   - Profile settings (name, email, avatar)
+   - Preferred learning modes (default selections)
+   - Notification preferences
+   - Subscription plan display
+
+═══════════════════════════════════════
+AI INTEGRATION
+═══════════════════════════════════════
+Use the Anthropic Claude API (claude-sonnet-4-20250514) for all transformations.
+
+System prompt for transformations:
+"You are Nuuve, an AI learning assistant. Your job is to transform academic content into personali
